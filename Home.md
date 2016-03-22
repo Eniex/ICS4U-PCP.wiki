@@ -2,11 +2,12 @@
 
 ## Objective
 State the goal of this project.  What will you be creating?
+
 A website
 
 ## Motivations
 What are your motivations for your objective?  Why do you wish to create what you have stated.
-many more options to express what you want to put on the site/different view from a video game
+Many more options to express what you want to put on the site/different view from a video game
 
 ## Languages
 What programming languages do you for see learning and/or applying?  Although you are in the initial stages, be as specific as possible:
